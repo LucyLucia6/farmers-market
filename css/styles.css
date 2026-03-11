@@ -1,0 +1,106 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Ovo&display=swap");
+html {
+  box-sizing: border-box;
+}
+*,
+*:before,
+*:after {
+  box-sizing: inherit;
+}
+:root {
+  --primary-white: #ffffff;
+  --secondary-cream: #fff0cb;
+  --secondary-carrot: #f49619;
+  --secondary-rust: #b55232;
+  --secondary-ironstone: #824737;
+  --secondary-pine: #4c7031;
+  --secondary-black: #000000;
+}
+
+body{
+  font-family: Nunito Sans, Sans-serif, Ovo;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+img {
+  max-width: 100%;
+}
+.logo {
+  max-width: 350px;
+  justify-content: center;
+}
+
+header {
+  background-color: var(--secondary-cream);
+  border-bottom: 18px double var(--secondary-rust);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 1rem;
+}
+nav {
+  text-align: center;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+nav a {
+  color: var(--secondary-pine);
+  text-decoration: none;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+nav ul {
+  display: flex;
+  list-style-type: none;
+  text-decoration: none;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+footer {
+  background-color: var(--secondary-pine);
+  color: #ffffff;
+  text-align: center;
+  padding: 2rem 0;
+  margin-top: 3rem;
+  border-top: 15px double var(--secondary-carrot);
+}
+.button {
+  background-color: var(--secondary-pine);
+  display: inline-block;
+  border-radius: 12px;
+  color: var(--primary-white);
+  text-decoration: none;
+  padding: 0.75rem;
+}
+
+@media (min-width: 700px) {
+  .season-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+    text-align: left;
+  }
+  .paragraph {
+    height: 100px;
+  }
+}
+
+@media (min-width: 925px) {
+  .season-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 1rem;
+  }
+  .paragraph {
+    height: 100px;
+  }
+  header {
+    align-items: end;
+  }
+}
